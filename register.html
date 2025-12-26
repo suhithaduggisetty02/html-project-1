@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>EduWeb | Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h1 class="logo">EduWeb</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="webinars.html">Webinars</a>
+    </nav>
+</header>
+
+<section class="section light-bg">
+    <h2 class="section-title">User Registration</h2>
+
+    <form class="form" onsubmit="registerUser(event)">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <select required>
+            <option value="">Select Webinar</option>
+            <option>Web Development</option>
+            <option>AI & ML</option>
+        </select>
+        <button type="submit">Register</button>
+        <p id="msg"></p>
+    </form>
+
+    <a href="webinars.html" class="next-link">Next → View Webinars</a>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
